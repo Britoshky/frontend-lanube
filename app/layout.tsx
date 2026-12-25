@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -81,6 +82,7 @@ export default function RootLayout({
         <Navbar />
         <div className="pt-[4.5rem]">{children}</div>
         <Footer />
+        <Script src="/festividades.js?v=2026-12-25" data-sitio="Radio La Nube" strategy="afterInteractive" />
       </body>
     </html>
   );
